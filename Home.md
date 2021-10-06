@@ -23,7 +23,7 @@
 
 - Agenda
   - Attendees
-    - Geomon, Albert, Daniel, Brian, Marco, Upkar (regrets)
+    - Geomon, Albert, Daniel, Brian, Marco
   - Latest news from the project
     - Open Source Summit panel on Tuesday, Sep 28
     - Zephyr mini-summit
