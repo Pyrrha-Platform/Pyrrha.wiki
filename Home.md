@@ -6,7 +6,7 @@
 
 - Agenda
   - Attendees
-    - Albert, Daniel, Brian, Marco, Upkar
+    - Albert, Daniel, Brian, Marco, Upkar, Salome
   - Introductions of new members  
   - Latest news from the project
     - [Prometeo nominated for an award in Joan's community](https://www.youtube.com/watch?v=SJeXlX1wN0s). A great way to attract new members: 
@@ -14,9 +14,10 @@
   - Work that's been completed
     - Marco: Still working through the watch app updates and GPS validations/permissions. Still needs to compare Pyrrha vs Prometeo mobile app differences.
     - Brian: Unit tests and samples in place. Implementing the new sensor data into PPM. Will likely finish Friday. Waiting to get to a milestone before flipping to public.
-    - Albert: Confirm whether the data on the dashboard for the last 60 readings is correctly connected to time when calculating. Should validate with Joan or the firefighters. Will play with sensor simulator to provide once per minute, and random intervals to compare side by side on the chart: https://github.com/Pyrrha-Platform/Pyrrha-Sensor-Simulator/blob/main/action/server.js#L15
+    - Albert: Confirm whether the data on the dashboard for the last 60 readings is correctly connected to time when calculating. Should validate with Joan or the firefighters. Will play with sensor simulator to provide once per minute, and [random intervals](https://github.com/Pyrrha-Platform/Pyrrha-Sensor-Simulator/blob/main/action/server.js#L15) to compare side by side on the chart.
     - Daniel: Met with Marco re the mobile apps and GPS. Have the data.
     - Upkar: Need to make sure the backend infrastructure is back up after worker upgrades. Would be good to test with Docker Compose. Need to update the Kubernetes instructions for VPC, and move to deployment configurations.
+    - Salome: Preparing for the event tomorrow and engaging folks into the community.
 
 ### September 29, 2021
 
