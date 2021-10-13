@@ -6,12 +6,11 @@
 
 - Agenda
   - Attendees
-    - Albert U., Daniel C., Upkar L., Marco E.,
+    - Albert U., Daniel C., Upkar L., Marco E.
   - Introductions of new members  
     - Daniel Campos Olivares
   - Latest news from the project
     - Samsung(phones/watches) had run some field tests in Canada
-
   - Work that's been completed
     - Marco: Still working through the watch app updates and GPS to match locations/permissions. To send data to QA location differences.
     - Daniel C.: update docker files, update docker builds, and cleaned up configurations.
