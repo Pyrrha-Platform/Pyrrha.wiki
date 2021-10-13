@@ -2,6 +2,18 @@
 
 ## Meeting notes 
 
+### October 13, 2021
+
+- Agenda
+  - Attendees
+    - 
+  - Introductions of new members  
+    - 
+  - Latest news from the project
+    - 
+  - Work that's been completed
+    - 
+
 ### October 6, 2021
 
 - Agenda
