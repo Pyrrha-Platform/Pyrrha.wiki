@@ -6,9 +6,9 @@
 
 - Agenda
   - Attendees
-    - Albert U., Upkar L., Salome V., Brian B., Juliana.
+    - Albert U., Upkar L., Salome V., Brian B., Julia
   - Introductions of new members  
-    - Julia Helena Aguilar
+    - Julia
   - Latest news from the project and work that's been completed.
     - Daniel updating dashboard instructions and packages.
     - Upkar setting up read/write and read user for database user.
