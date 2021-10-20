@@ -2,6 +2,19 @@
 
 ## Meeting notes 
 
+### October 20, 2021
+
+- Agenda
+  - Attendees
+    - Albert U., Upkar L., Salome V., Brian B., Juliana.
+  - Introductions of new members  
+    - Juliana Helena Aguilar
+  - Latest news from the project
+    - 
+  - Work that's been completed
+    - 
+
+
 ### October 13, 2021
 
 - Agenda
@@ -15,8 +28,6 @@
     - Marco: Still working through the watch app updates and GPS to match locations/permissions. To send data to QA location differences.
     - Daniel C.: update docker files, update docker builds, and cleaned up configurations.
     - Albert: Still working through Sensor Simulator and randomize feeds by random intervals.
-
-
 
 ### October 6, 2021
 
