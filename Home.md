@@ -8,11 +8,12 @@
   - Attendees
     - Albert U., Upkar L., Salome V., Brian B., Juliana.
   - Introductions of new members  
-    - Juliana Helena Aguilar
-  - Latest news from the project
-    - 
-  - Work that's been completed
-    - 
+    - Julia Helena Aguilar
+  - Latest news from the project and work that's been completed.
+    - Daniel updating dashboard instructions and packages.
+    - Upkar setting up read/write and read user for database user.
+    - Daniel C has done great Docker-related changes.
+    - Julia can follow the Docker Compose steps for all connection except IoT.
 
 
 ### October 13, 2021
