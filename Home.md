@@ -8,13 +8,14 @@
   - Attendees
     - Albert U., Upkar L., Salome V., Brian B., Julia
   - Introductions of new members  
-    - Julia
+    - Julia, Ramana
   - Latest news from the project and work that's been completed.
-    - Daniel updating dashboard instructions and packages.
-    - Upkar setting up read/write and read user for database user.
+    - Daniel updating dashboard instructions and packages which Julia can use.
+    - Upkar setting up read/write and read user for the database user.
     - Daniel C has done great Docker-related changes.
     - Julia can follow the Docker Compose steps for all connections except Watson IoT, which needs to be provisioned.
-
+    - Albert has been working on the sensor simulator to randomize readings rather than assuming they are every minute.
+    - Brian pushed a PR ready to merge, will be able to archive old firmware for next meeting.
 
 ### October 13, 2021
 
