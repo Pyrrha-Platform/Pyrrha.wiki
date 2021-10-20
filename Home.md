@@ -13,7 +13,7 @@
     - Daniel updating dashboard instructions and packages.
     - Upkar setting up read/write and read user for database user.
     - Daniel C has done great Docker-related changes.
-    - Julia can follow the Docker Compose steps for all connection except IoT.
+    - Julia can follow the Docker Compose steps for all connections except Watson IoT, which needs to be provisioned.
 
 
 ### October 13, 2021
