@@ -14,6 +14,10 @@
     - Julia will look into TimeAgo dashboard issue.
     - Brian pushed the PR, now merged. Need to optimize now how the data is stored locally and forwarded on to the mobile app. Will evaluate CSV vs JSON files... whatever works best. After that will look at BLE and then should be able to make it public.
 
+### October 27, 2021
+
+- No meeting
+
 ### October 20, 2021
 
 - Agenda
