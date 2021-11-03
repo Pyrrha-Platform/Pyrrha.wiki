@@ -2,6 +2,18 @@
 
 ## Meeting notes 
 
+### November 3, 2021
+
+- Agenda
+  - Attendees
+    - Albert U., Brian B., Albert U., Daniel K., Julia H. A.
+  - Latest news from the project and work that's been completed.
+    - Daniel continued work on the dashboard map with dummy data and data handling if empty.
+    - Marco started doing the GPS in the Prometeo version of the mobile app, will need to go upstream to Pyrrha version.
+    - Albert to review the latest info from John's explanation and document desired behavior (how to handle gaps in time and disregard nulls).
+    - Julia will look into TimeAgo dashboard issue.
+    - Brian pushed the PR, now merged. Need to optimize now how the data is stored locally and forwarded on to the mobile app. Will evaluate CSV vs JSON files... whatever works best. After that will look at BLE and then should be able to make it public.
+
 ### October 20, 2021
 
 - Agenda
