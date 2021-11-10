@@ -2,6 +2,20 @@
 
 ## Meeting notes 
 
+### November 10, 2021
+
+- Agenda
+  - Attendees
+    - Brian B., Albert U., Daniel K., Marco R., Upkar L., Salome V.
+  - Latest news from the project and work that's been completed.
+    - Daniel K pushed some minor dependency updates to the mobile app.
+    - Daniel C provided a new base image for Rules Decision, Upkar tested and merged. Lighter weight and no security flags.
+    - There are some open dependency issues (not visible to the public).
+    - Daniel K responded to some Docker Compose issues. Albert to confirm whether still open.
+    - The cluster down issue is now resolved.
+    - The latest iteration of the Zephyr firmware is now public. Well-documented with design decisions. We'll test with this version, then revisit if the issues are real.
+    - Brian will now look at Bluetooth connectivity. Need to figure out how to test with phone. Marco to try to build latest Pyrrha mobile app and share APK with Brian and Daniel K.
+
 ### November 3, 2021
 
 - Agenda
