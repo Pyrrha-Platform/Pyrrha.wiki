@@ -6,11 +6,11 @@
 
 - Agenda
   - Attendees
-    - Upkar L, Marco, Salome, Brian
+    - Upkar L., Marco R., Salome V., Brian B.
   - Latest news from the project and work that's been completed.
     - Upkar checking docker-compose to ensure all services are working as expected. Julia ran into some issues
     - Marco working with Brian on board and hardware. Additionally message specification in this [PR](https://github.com/Pyrrha-Platform/Pyrrha-Z/pull/8).
-    - Brian: started on bluetooth notification to send data from device to the client (mobile)
+    - Brian started on bluetooth notification to send data from device to the client (mobile)
     - Salome: No updates
 
 ### November 10, 2021
