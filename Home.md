@@ -9,7 +9,7 @@
     - Upkar L., Daniel K., Salome V., Brian B.
   - Latest news from the project and work that's been completed.
     - Upkar fixed the docker-compose issue.
-    - Brian has given Marco the info to get him started.
+    - Brian has given Marco the info to get him started. Will have a Bluetooth update soon hopefully.
     - Salome working with the volunteer from Arrow, Carlos Matthias, on hardware components.
     - Daniel to incorporate latest from main into map branch. Engage Julia to see if she wants to improve the map.
 
