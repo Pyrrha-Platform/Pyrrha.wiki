@@ -8,8 +8,10 @@
   - Attendees
     - Upkar L., Daniel K., Salome V., Brian B.
   - Latest news from the project and work that's been completed.
-    - Upkar fixed the docker-compose issue
-    - Marco working with Brian on board and hardware. Additionally message specification in this [PR](https://github.com/Pyrrha-
+    - Upkar fixed the docker-compose issue.
+    - Brian has given Marco the info to get him started.
+    - Salome working with the volunteer from Arrow, Carlos Matthias, on hardware components.
+    - Daniel to incorporate latest from main into map branch. Engage Julia to see if she wants to improve the map.
 
 ### November 24, 2021
 
