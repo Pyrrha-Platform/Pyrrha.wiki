@@ -6,9 +6,11 @@
 
 - Agenda
   - Attendees
-    - Upkar L., Daniel K., Julia H. A
+    - Upkar L., Daniel K., Julia H. A., Brian B.
   - Latest news from the project and work that's been completed.
-    - Julia still working through some Docker Compose/package.json issues
+    - Julia still working through some Docker Compose/package.json issues.
+    - Upkar fixed a nodemon dev versus prod Dockerfile configuration.
+    - Brian has a pull request for Bluetooth, but no physical device yet to test. Almost feature parity with existing firmware, which we can then archive.
 
 ### December 1, 2021
 
