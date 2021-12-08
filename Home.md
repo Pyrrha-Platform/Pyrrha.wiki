@@ -2,6 +2,14 @@
 
 ## Meeting notes 
 
+### December 8, 2021
+
+- Agenda
+  - Attendees
+    - Upkar L., Daniel K., Julia H. A
+  - Latest news from the project and work that's been completed.
+    - Julia still working through some Docker Compose/package.json issues
+
 ### December 1, 2021
 
 - Agenda
