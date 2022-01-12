@@ -2,6 +2,14 @@
 
 ## Meeting notes 
 
+### January 12, 2022
+
+- Agenda
+  - Attendees
+    - Upkar L., Daniel K., Brian B., Salome V., Marco R.
+  - Latest news from the project and work that's been completed.
+    - 
+
 ### December 8, 2021
 
 - Agenda
