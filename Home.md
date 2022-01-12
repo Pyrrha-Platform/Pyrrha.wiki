@@ -12,7 +12,7 @@
     - Need to follow up with folks who have been experimenting with the Docker Compose env.
     - Marco going through local data storage on mobile. Was able to build Pyrrha mobile app.
     - Reengage with Arrow and Samsung invites. Need to think through the timing of the call? Daniel will post a poll.
-    - Brian has as Bluetooth testing app, but needs an actual environment
+    - Brian has a Bluetooth testing app but needs an actual environment. Will work with Marco on the integration with Android app.
 
 ### December 8, 2021
 
