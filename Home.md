@@ -8,7 +8,11 @@
   - Attendees
     - Upkar L., Daniel K., Brian B., Salome V., Marco R.
   - Latest news from the project and work that's been completed.
-    - 
+    - Will need to post invites in Slack to alert to new cadence of meetings.
+    - Need to follow up with folks who have been experimenting with the Docker Compose env.
+    - Marco going through local data storage on mobile. Was able to build Pyrrha mobile app.
+    - Reengage with Arrow and Samsung invites. Need to think through the timing of the call? Daniel will post a poll.
+    - Brian has as Bluetooth testing app, but needs an actual environment
 
 ### December 8, 2021
 
