@@ -2,6 +2,19 @@
 
 ## Meeting notes 
 
+### January 19, 2022
+
+- Agenda
+  - Attendees
+    - Upkar L., Daniel K., Brian B., Salome V.
+  - Latest news from the project and work that's been completed.
+    - Will connect with Arrow and Samsung to ask their preference for meeting time.
+    - Upkar could not reproduce Albert's Docker Compose issue.
+    - Will be starting with a fresh environment.
+    - Salome create an article on Pyrrha that will be published next month.
+    - Brian was able to connect with Marco, but still needs some app stuff when he returns.
+
+
 ### January 12, 2022
 
 - Agenda
