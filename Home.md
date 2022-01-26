@@ -6,7 +6,7 @@
 
 - Agenda
   - Attendees
-    - Upkar L., Brian B., Salome V.
+    - Upkar L., Daniel K., Brian B., Salome V.
   - 
 
 ### January 19, 2022
