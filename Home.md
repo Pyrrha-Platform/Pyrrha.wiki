@@ -2,6 +2,13 @@
 
 ## Meeting notes 
 
+### January 26, 2022
+
+- Agenda
+  - Attendees
+    - Upkar L., Brian B., Salome V.
+  - 
+
 ### January 19, 2022
 
 - Agenda
