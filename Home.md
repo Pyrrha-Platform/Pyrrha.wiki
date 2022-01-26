@@ -13,6 +13,7 @@
     - Brian still waiting on Bluetooth device, will work on additional features in the meantime
     - Fixed the issue by making the minor version be the pinned Docker image version
     - Daniel C. wrote a [great article on container optimization](https://snyk.io/blog/best-practices-containerizing-python-docker/). We've integrated many of these ideas into the projects.
+    - Have not moved meeting times until we get new attendees
 
 ### January 19, 2022
 
