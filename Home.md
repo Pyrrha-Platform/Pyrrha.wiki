@@ -7,7 +7,11 @@
 - Agenda
   - Attendees
     - Upkar L., Daniel K., Brian B., Salome V.
-  - 
+  - Latest news from the project and work that's been completed.
+    - New watch SDK moving to WearOS rather than Tizen, so will invite new Samsung folks
+    - Daniel merged in the map stuff, since it didn't break the main dashboard
+    - Brian still waiting on Bluetooth device, will work on additional features in the meantime
+    - Fixed the issue by making the minor version be the pinned Docker image version
 
 ### January 19, 2022
 
