@@ -2,6 +2,15 @@
 
 ## Meeting notes 
 
+### February 2, 2022
+
+- Agenda
+  - Attendees
+    - Upkar L., Daniel K., Brian B., Salome V.
+  - Latest news from the project and work that's been completed.
+    - Daniel upgraded all the latest Carbon and React packages to resolve security issues.
+    - 
+
 ### January 26, 2022
 
 - Agenda
