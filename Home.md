@@ -9,7 +9,9 @@
     - Upkar L., Daniel K., Brian B., Salome V.
   - Latest news from the project and work that's been completed.
     - Daniel upgraded all the latest Carbon and React packages to resolve security issues.
-    - 
+    - Still need to look into the App ID testing and update docs
+    - Daniel C. fixed one of the issues mentioned by Albert, but still running into issues.
+    - Salome will be presenting on Feb 15 with a network/edge colleague from Kyndryl. Ask students to get involved.
 
 ### January 26, 2022
 
