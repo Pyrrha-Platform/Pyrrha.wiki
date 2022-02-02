@@ -12,6 +12,7 @@
     - Still need to look into the App ID testing and update docs
     - Daniel C. fixed one of the issues mentioned by Albert, but still running into issues.
     - Salome will be presenting on Feb 15 with a network/edge colleague from Kyndryl. Ask students to get involved.
+    - Brian will keep his PR in WIP. The Bluetooth override is in place. Wants to figure out if he wants to do the testing. Needs to decide the real-time versus average to generate the alarm.
 
 ### January 26, 2022
 
