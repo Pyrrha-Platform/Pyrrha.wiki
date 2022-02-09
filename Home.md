@@ -8,7 +8,10 @@
   - Attendees
     - Daniel K., Marco R.
   - Latest news from the project and work that's been completed.
-    - 
+    - According to Marco, Brian may be able to test with a mobile Bluetooth simulator. It allows you to connect and get messages that way.
+    - Marco needs the parts to set up a version of the device. Arrow Spain doesn't distribute the device. But there are other providers.
+    - Still research needed on WearOS vs Tizen.
+    - As for the immediate vs averages to determine alerts, [the average is the documented exposure that is the most important](https://github.com/Pyrrha-Platform/Pyrrha-Rules-Decision).
 
 ### February 2, 2022
 
