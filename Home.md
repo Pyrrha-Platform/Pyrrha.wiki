@@ -2,6 +2,14 @@
 
 ## Meeting notes 
 
+### February 9, 2022
+
+- Agenda
+  - Attendees
+    - Daniel K., Marco R.
+  - Latest news from the project and work that's been completed.
+    - 
+
 ### February 2, 2022
 
 - Agenda
