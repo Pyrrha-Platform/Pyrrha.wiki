@@ -2,6 +2,22 @@
 
 ## Meeting notes 
 
+### February 16, 2022
+
+- Agenda
+  - Attendees
+    - Daniel K., Jose Luis M., Charlie E., Salome V., Marco R.
+  - Latest news from the project and work that's been completed.
+    - Brian still waiting on answers to some of the open questions around LEDs, averages, and Bluetooth.
+    - Documentation should still be good for anyone to set it up.
+    - Marco uses a [particular Bluetooth test app](https://apps.apple.com/es/app/bluetooth-terminal/id1058693037), it may not be the same as Brian's. But need to confirm it's equal to the smartphone implementation.
+    - Marco has found local provider for the bill of material components. If trouble persists, Brian will be able to send.
+    - Marco will see if there are any new docs on WearOS in the Knox Partner Portal.
+    - Upkar will check on back end cluster state (which account is the primary backend).
+    - Salome presented the Pyrrha project to a local university. Showed the v2 (green) and v3 (orange) devices. 
+    - The Kyndryl folks are setting up local environment and reviewing architecture for a potential LoRa approach when no cell network. 
+    - Salome and Marco will be there at Mobile World Congress. Will need to connect to set up the demo.
+
 ### February 9, 2022
 
 - Agenda
