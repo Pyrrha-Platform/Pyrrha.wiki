@@ -2,6 +2,14 @@
 
 ## Meeting notes 
 
+### February 23, 2022
+
+- Agenda
+  - Attendees
+    - TBD
+  - Latest news from the project and work that's been completed.
+    - TBD
+
 ### February 16, 2022
 
 - Agenda
