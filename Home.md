@@ -13,7 +13,7 @@
     - Salome preparing for Mobile World Congress.
     - Jose and the team doing Network and Edge practice have been understanding the architecture to evaluate network access.
     - Daniel running into proxyMiddleware issue. Will review with node fetch as well.
-    - Tehila to check out the Docker Compose.
+    - Tehila to check out the Docker Compose setup environment to explore Docker, IBM Cloud, Carbon React.
 
 ### February 16, 2022
 
