@@ -6,9 +6,13 @@
 
 - Agenda
   - Attendees
-    - TBD
+    - Salome, Jose, Tehila, Upkar, Daniel
   - Latest news from the project and work that's been completed.
-    - TBD
+    - New member from IBM, Tehila. Will send the intro to open source.
+    - Charlie was able to set up the Docker env. Had some suggestions. 
+    - Salome preparing for Mobile World Congress.
+    - Jose and the team doing Network and Edge practice have been understanding the architecture to evaluate network access.
+    - Daniel running into proxyMiddleware issue. Will review with node fetch as well.
 
 ### February 16, 2022
 
