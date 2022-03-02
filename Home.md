@@ -12,6 +12,8 @@
     - Charlie, Upkar, Daniel worked through latest dashboard updates. Jose and demo went well.
     - Should begin to look at the development versus production environment. Test cluster in our account, production Prometeo. GitHub will push automatically to development, manually to Production.
     - Explored whether and how to integrate the BrickThru solution.
+    - Brian will merge his work in progress Bluetooth PR
+    - Daniel still working on the Map UI. Work in progress PR will not yet be merged.
 
 ### February 23, 2022
 
