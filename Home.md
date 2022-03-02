@@ -8,7 +8,10 @@
   - Attendees
     - Salome, Upkar, Daniel
   - Latest news from the project and work that's been completed.
-    - TBD
+    - Salome met with Samsung at Mobile World Congress. Next follow-up is to make introductions with Lion to discuss pre-prod prototype.
+    - Charlie, Upkar, Daniel worked through latest dashboard updates. Jose and demo went well.
+    - Should begin to look at the development versus production environment. Test cluster in our account, production Prometeo. GitHub will push automatically to development, manually to Production.
+    - Explored whether and how to integrate the BrickThru solution.
 
 ### February 23, 2022
 
