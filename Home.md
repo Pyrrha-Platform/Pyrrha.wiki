@@ -2,6 +2,14 @@
 
 ## Meeting notes 
 
+### March 2, 2022
+
+- Agenda
+  - Attendees
+    - Salome, Upkar, Daniel
+  - Latest news from the project and work that's been completed.
+    - TBD
+
 ### February 23, 2022
 
 - Agenda
