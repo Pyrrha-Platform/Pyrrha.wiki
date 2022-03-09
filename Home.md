@@ -2,6 +2,18 @@
 
 ## Meeting notes 
 
+### March 9, 2022
+
+- Agenda
+  - Attendees
+    - Daniel, Brian, Marco, Upkar, Charlie, Salome
+  - Latest news from the project and work that's been completed.
+    - Marco has received the new board from Brian so he can integrate with the mobile app and Bluetooth. Nordic Semiconductor development kit. 
+    - Bluetooth pull request from Brian ready to be merged.
+    - Upkar working on a Terraform configuration for deploying clusters that Pyrrha can be deployed to.
+    - Daniel now able to test the map component now that the router configuration is fixed.
+    - Salome's [open source article is published](https://www.digitalbizmagazine.com/el-codigo-abierto-ayuda-a-salvar-vidas/).
+
 ### March 2, 2022
 
 - Agenda
