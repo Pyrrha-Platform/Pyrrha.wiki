@@ -13,6 +13,7 @@
     - Upkar working on a Terraform configuration for deploying clusters that Pyrrha can be deployed to.
     - Daniel now able to test the map component now that the router configuration is fixed.
     - Salome's [open source article is published](https://www.digitalbizmagazine.com/el-codigo-abierto-ayuda-a-salvar-vidas/).
+    - Additional developers may be coming on the call next week from several organizations.
 
 ### March 2, 2022
 
