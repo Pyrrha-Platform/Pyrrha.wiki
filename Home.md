@@ -14,6 +14,7 @@
     - Production Kubernetes back end is going to be in the Prometeo account. We'll use the Call for Code account for development. Will see comparative environment between OpenShift and Kube.
     - Marco still working with his local board. 
     - Salome will invite Brian from Argentina to join us next week.
+    - Jose is looking for ways to deploy the system for the Valencia test. Wants to work on some tasks.
 
 ### March 9, 2022
 
