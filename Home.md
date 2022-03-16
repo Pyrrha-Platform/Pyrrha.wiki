@@ -2,6 +2,19 @@
 
 ## Meeting notes 
 
+### March 16, 2022
+
+- Agenda
+  - Attendees
+    - Daniel, Brian, Upkar, Jose, Charlie, Salome
+  - Latest news from the project and work that's been completed.
+    - Salome and Brian met with James from Samsung. Summary is that we need the details of help needed from their developers to take advantage of the Samsung health APIs. Need to send a list of technical details where help is needed. Daniel will create a wiki page with data points needed, map those to the Knox Partner Portal APIs, then we can share that with James. Target is to send it to them before the meeting and as soon as possible.
+    - Daniel completed an end-to-end map with device location devices.
+    - Need to be able to prepare an environment ahead of the Valencia test so that Joan can see how the devices work before going to the field.
+    - Production Kubernetes back end is going to be in the Prometeo account. We'll use the Call for Code account for development. Will see comparative environment between OpenShift and Kube.
+    - Marco still working with his local board. 
+    - Salome will invite Brian from Argentina to join us next week.
+
 ### March 9, 2022
 
 - Agenda
