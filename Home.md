@@ -6,7 +6,7 @@
 
 - Agenda
   - Attendees
-    - Daniel, Brian, Upkar, Jose, Charlie, Salome
+    - Daniel, Brian, Upkar, Jose, Charlie, Salome, Marco
   - Latest news from the project and work that's been completed.
     - Salome and Brian met with James from Samsung. Summary is that we need the details of help needed from their developers to take advantage of the Samsung health APIs. Need to send a list of technical details where help is needed. Daniel will create a wiki page with data points needed, map those to the Knox Partner Portal APIs, then we can share that with James. Target is to send it to them before the meeting and as soon as possible.
     - Daniel completed an end-to-end map with device location devices.
