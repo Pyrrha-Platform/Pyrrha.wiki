@@ -7,11 +7,11 @@
 - Cardioxyhemoglobin
 - Methemoglobin
 
-Gases- Current Sensors
-Temperature
-Humidity
-Carbon Monoxide (CO)
-Nitrogen Dioxide (NO2)
+Gases- Current Sensors:
+Temperature,
+Humidity,
+Carbon Monoxide (CO),
+Nitrogen Dioxide (NO2).
 
 Additional chemical/toxin sensors:
 •	Acrolein, formaldehyde, benzene
