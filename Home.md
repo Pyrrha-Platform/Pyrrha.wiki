@@ -2,6 +2,19 @@
 
 ## Meeting notes 
 
+### March 22, 2022
+
+- Agenda
+  - Attendees
+    - Facundo, Brian S, Brian B, Salome, Upkar, Marco, Daniel
+  - Latest news from the project and work that's been completed.
+    - Introductions Facundo, Brian S from Argentina, volunteers. Will send contacts.
+    - Charlie working on a PoC with VerneMQ related MQTT/IoT device management to replace Watson IoT
+    - Upkar working with Charlie on the latest DevOps for deploying services to the new dev environment
+    - One Docker Compose for local, one Helm command for Kubernetes and OpenShift
+    - Marco has some issues with the local development environment. Will need to follow GNU Arm Embedded if using macOS, otherwise will use Ubuntu. Will target the one from GitHub.
+    - Marco checked out the Knox Partner Portal to find the APIs needed, but it didn't show what he was looking for. Rodrigo mentioned that he will instead try to provide the APIs needed.
+
 ### March 16, 2022
 
 - Agenda
