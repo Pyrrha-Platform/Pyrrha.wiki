@@ -1,5 +1,6 @@
+## Sensor data points
 
-## Data points needed
+### Health data points needed
 - GPS 
 - Heart Rate
 - Breath Rate
@@ -7,32 +8,33 @@
 - Cardioxyhemoglobin
 - Methemoglobin
 
-Gases- Current Sensors:
-Temperature,
-Humidity,
-Carbon Monoxide (CO),
-Nitrogen Dioxide (NO2).
+### Current environmental data captured
+- Temperature
+- Humidity
+- Carbon Monoxide (CO)
+- Nitrogen Dioxide (NO2)
 
-Additional chemical/toxin sensors:
-•	Acrolein, formaldehyde, benzene
+### Environmental data points needed 
+- Acrolein
+- Formaldehyde
+- Benzene
 
-Other:
-•	GPS integration with smartphone and dashboard
-•	Improve smartwatch integration
-•	Haptic vibrations to the firefighter
-•	Sound and visual alerts
-•	Best practices for UX
-•	Testing of dashboard on tablet
-•	Additional physiological readings from wearable
-•	Complete the firefighter loop via mobile and watch notifications integrating device readings
-•	Security, updates and improvements from field testing and PoCs in the mobile app (smart phone and smart watch capabilities)
-•	Maximize alerts and visuals for firefighters and command center
-
+### Other desired integrations
+- GPS integration with smartphone and dashboard
+- Improve smartwatch integration
+- Haptic vibrations to the firefighter
+- Sound and visual alerts
+- Best practices for UX
+- Testing of the dashboard on a tablet
+- Additional physiological readings from wearable
+- Complete the firefighter loop via mobile and watch notifications integrating device readings
+- Security, updates, and improvements from field testing and PoCs in the mobile app (smartphone and smartwatch capabilities)
+- Maximize alerts and visuals for firefighters and command center
 
 ## Potential APIs from Knox to integrate
 - TBD
 - TBD
 
-## Minimum Android and Samsung device levels
+## Minimum Android, WearOS/Tizen, and Samsung device levels
 - TBD
 - TBD
