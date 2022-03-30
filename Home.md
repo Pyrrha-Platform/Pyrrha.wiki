@@ -2,7 +2,18 @@
 
 ## Meeting notes 
 
-### March 22, 2022
+### March 30, 2022
+
+- Agenda
+  - Attendees
+    - Brian B, Salome, Upkar, Marco, Daniel
+  - Latest news from the project and work that's been completed.
+    - Planning for Valencia underway
+    - Mapping feature merged, still need to inject the MapBox key securely
+    - VerneMQ research to replace the broker and device management being explored by Charlie (will need to explore Lite IoT, existing device management UI, database)
+    - Marco focused on Valencia pilot and mobile rather than the new device environment. Researching how to use WearOS with Galaxy 4 smartwatches.
+
+### March 23, 2022
 
 - Agenda
   - Attendees
