@@ -6,7 +6,7 @@
 
 - Agenda
   - Attendees
-    - TBD
+    - Salome, Alejandro, Facundo, Charles, Charlie, Daniel, George
   - Latest news from the project and work that's been completed.
     - TBD
 
