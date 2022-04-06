@@ -8,7 +8,10 @@
   - Attendees
     - Salome, Alejandro, Facundo, Charles, Charlie, Daniel, George
   - Latest news from the project and work that's been completed.
-    - TBD
+    - Planning for Valencia underway, with a meeting with Samsung tomorrow
+    - Rodrigo has sent details on what's needed for the Samsung APIs
+    - Upkar going to be embedding the MapBox key into the DevOps process
+    - VerneMQ details from Charlie about short and long term replacements for Watson IoT
 
 ### March 30, 2022
 
