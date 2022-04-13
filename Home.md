@@ -2,6 +2,19 @@
 
 ## Meeting notes 
 
+### April 13, 2022
+
+- Agenda
+  - Attendees
+    - Upkar, Marco Charlie, Daniel, George
+  - Latest news from the project and work that's been completed.
+    - Marco still looking at APIs but need Samsung help to accelerate usage, and contributions.
+    - Marco has been busy with the holidays, will be looking at the board once again.
+    - Valencia planning paperwork in process.
+    - George will give the new device a test when the time comes.
+    - MapBox code is now deployed on the server. Complaining about Babel config. Looking at consolidating Helm.
+    - No updates from Charlie on VerneMQ
+
 ### April 6, 2022
 
 - Agenda
