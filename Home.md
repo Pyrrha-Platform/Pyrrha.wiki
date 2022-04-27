@@ -2,6 +2,18 @@
 
 ## Meeting notes 
 
+### April 27, 2022
+
+- Agenda
+  - Attendees
+    - Upkar, Marco Charlie, Daniel, Salome
+  - Latest news from the project and work that's been completed.
+    - The Prometeo team was with Arrow in Florida to accept the Edison Award for life-saving tech. American Red Cross won Silver, and would like to join the Pyrrha community. Will invite them to join. Salome will work with Edison on a free assessment. Daniel will attend.
+    - Charlie has been able to prove out VerneMQ. With App ID optional, it can be completely local and deployed in a hybrid manner.
+    - Brian still waiting on an update from Marco. Will start drafting designs for the hardware that's easier to work with.
+    - Marco waiting on newest hardware for Samsung watch. Still don't have the watch. Will need to do some testing for the Valencia pilot.
+    - Will aim to replace Watson IoT before pilot.
+
 ### April 13, 2022
 
 - Agenda
