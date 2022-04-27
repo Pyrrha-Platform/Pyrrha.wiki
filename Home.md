@@ -12,7 +12,8 @@
     - Charlie has been able to prove out VerneMQ. With App ID optional, it can be completely local and deployed in a hybrid manner.
     - Brian still waiting on an update from Marco. Will start drafting designs for the hardware that's easier to work with.
     - Marco waiting on newest hardware for Samsung watch. Still don't have the watch. Will need to do some testing for the Valencia pilot.
-    - Will aim to replace Watson IoT before pilot.
+    - Will aim to replace Watson IoT before pilot. Currently dependent on Samsung devices and port. Will aim for the third week of May.
+    - The maps page is up, but needs to go from hardcoded JSON to tie into WebSocket and database. Daniel will open issue.
 
 ### April 13, 2022
 
