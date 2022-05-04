@@ -2,11 +2,25 @@
 
 ## Meeting notes 
 
+### May 4, 2022
+- Agenda
+  - Attendees
+    - Upkar, Salome, Charlie, Brian, Matthew
+  - Latest news from the project and work that's been completed.
+    - Matt joined for the first time today. Met Salome at the Edison awards and was interested in the technology. He works at American Red Cross and started a program called Code for Good.
+    - Upkar to work on production k8s cluster with appropriate GitHub Actions
+    - Fire department in Valencia: proposed plan has been postponed to October, but willing to do some testing towards the end of May (23rd or 30th). One test in May, and two in October.
+    - Salome speaking with Samsung to ensure devices are ready for the field testing.
+    - Salome getting more volunteers from the firefighter community for testing.
+    - Brian looking at hardware schematics and will be investigating for a few weeks. Should be able to produce a development board at the end.
+    - Charlie demoed Docker Compose version of VerneMQ mqtt changes. Also working on finalizing the k8s deployment version as well and will provide appropriate documentation on this change in the repository.
+
+
 ### April 27, 2022
 
 - Agenda
   - Attendees
-    - Upkar, Marco Charlie, Daniel, Salome
+    - Upkar, Marco, Charlie, Daniel, Salome
   - Latest news from the project and work that's been completed.
     - The Prometeo team was with Arrow in Florida to accept the Edison Award for life-saving tech. American Red Cross won Silver, and would like to join the Pyrrha community. Will invite them to join. Salome will work with Edison on a free assessment. Daniel will attend.
     - Charlie has been able to prove out VerneMQ. With App ID optional, it can be completely local and deployed in a hybrid manner.
