@@ -1,4 +1,4 @@
-# Welcome to the Pyrrha wiki!
+# Welcome to the Pyrrha wiki
 
 ## Meeting notes 
 
