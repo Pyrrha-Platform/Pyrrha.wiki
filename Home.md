@@ -33,7 +33,7 @@
 
 - Agenda
   - Attendees
-    - Upkar, Marco Charlie, Daniel, George
+    - Upkar, Marco, Charlie, Daniel, George
   - Latest news from the project and work that's been completed.
     - Marco still looking at APIs but need Samsung help to accelerate usage, and contributions.
     - Marco has been busy with the holidays, will be looking at the board once again.
