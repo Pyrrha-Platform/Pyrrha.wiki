@@ -2,6 +2,18 @@
 
 ## Meeting notes 
 
+### May 18, 2022
+- Agenda
+  - Attendees
+      - Upkar, Salome, Charlie
+  - Latest news from the project and work that's been completed.
+    - Salome waiting for Samsung devices for field testing in Valencia in the last week of May or first week of June
+    - Testing in Ayuntamiento, Las Rozas with 10-12 fire fighters (possibly in a bull pen)
+    - Portugal firefighters interested in field testing. Salome to meet with them this week
+    - event in Malaga (Southern Spain) to present a panel for "tech for good". Salome to connect with the local fire departments
+    - Upkar and Charlie worked on dev cluster. Created a single helm chart
+    - Charlie finishing the VerneMQ work in the dev cluster. Will test with Marco this week
+
 ### May 4, 2022
 - Agenda
   - Attendees
