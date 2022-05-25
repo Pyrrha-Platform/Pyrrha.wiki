@@ -2,6 +2,19 @@
 
 ## Meeting notes 
 
+### May 25, 2022
+- Agenda
+  - Attendees
+      - Upkar, Matt, Charlie, Marco, Salome
+  - Latest news from the project and work that's been completed
+    - Upkar and Charlie consolidated all helm charts into one helm chart for Pyrrha
+    - Upkar and Charlie to code review the VerneMQ MQTT broker. This would replace the paid Watson IoT service
+    - Upkar and Charlie to add GitHub actions for production environment
+    - Charlie and Marco conducted end to end tests in the development environment
+    - Marco is working on the watch application. Created simple applications both on watch and the mobile
+    - Salome working with Portugal colleagues to explore opportunities (15,000 firefighters)
+    - Salome also exploring b2b opportunities with Samsung in Portugal
+
 ### May 18, 2022
 - Agenda
   - Attendees
