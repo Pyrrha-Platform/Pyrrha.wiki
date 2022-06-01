@@ -2,6 +2,16 @@
 
 ## Meeting notes 
 
+### June 1, 2022
+- Agenda
+  - Attendees
+      - Upkar, Salome, Charlie, Jose, Emilio, Matt
+  - Latest news from the project and work that's been completed
+     - Jose brought up ThingsBoard as a potential replacement for IoT platform
+     - Charlie explained decision to go with VerneMQ
+     - Emilio joining from Kyndryl
+     - Salome - June 10th tentative dates with Valencia
+
 ### May 25, 2022
 - Agenda
   - Attendees
