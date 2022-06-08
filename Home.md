@@ -2,6 +2,17 @@
 
 ## Meeting notes 
 
+
+### June 8, 2022
+- Agenda
+  - Attendees
+      - Upkar, Charlie, Javier, Matt
+  - Latest news from the project and work that's been completed
+     - Marco finished creating a demo app for smart watch
+     - Marco to test VerneMQ with the team in the next week or so
+     - Salome - June 10th tentative dates with Valencia - not a field test, but a lab test
+     - Charlie working to integrate VerneMQ in development environment
+
 ### June 1, 2022
 - Agenda
   - Attendees
