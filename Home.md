@@ -2,6 +2,15 @@
 
 ## Meeting notes 
 
+### June 29, 2022
+- Agenda
+  - Attendees
+    - Charlie, Salome, Brian, Marco, Matthew
+  - Latest news from the project and work that's been completed
+    - Brian working on next revision prototype; working with mechanical engineers; is on track to have next version models ready in 4 weeks
+    - Marco is looking for information on the new account and environment; we will get this squared away
+    - Salome mentioned field testing in Valencia around October timeframe; looking for IBM to send someone, will work with Call for Code team on this
+    - Matthew reviewing content from Call for Code; spoke with someone at FEMA about getting approvals to use Prometeo devices
 
 ### June 8, 2022
 - Agenda
