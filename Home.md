@@ -2,6 +2,12 @@
 
 ## Meeting notes 
 
+### August 17, 2022
+- Agenda
+  - Attendees
+    - Daniel, Marco
+  - Discussed the integration of watch with phone, worked through data transfers and notifications. Will push to open source when ready to test.
+
 ### August 3, 2022
 - Agenda
   - Attendees
