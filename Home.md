@@ -7,6 +7,7 @@
   - Attendees
     - Daniel, Marco
   - Discussed the integration of watch with phone, worked through data transfers and notifications. Will push to open source when ready to test.
+  - Daniel mentioned that the dashboard UI is ready for displaying GPS lat/long on the map, but it's hardcoded. It needs two things: That the lat/long are added to the database from the device, and that they come through a WebSocket for the map page to complete the integration.
 
 ### August 3, 2022
 - Agenda
