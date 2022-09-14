@@ -2,6 +2,14 @@
 
 ## Meeting notes 
 
+### September 14, 2022
+- Agenda
+  - Attendees
+    - Charlie, Marco, Brian
+  - Discussed renderings that Brian has been working on for the hardware enclosure. He will be sharing those in Slack.
+  - Marco still working on the Samsung smart watch integration. 
+  - Team still awaiting exact dates for the testing in Valencia.
+
 ### August 17, 2022
 - Agenda
   - Attendees
