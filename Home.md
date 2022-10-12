@@ -2,6 +2,16 @@
 
 ## Meeting notes 
 
+### October 12, 2022
+- Agenda
+  - Attendees
+    - Charlie, Marco, Mateo, Ryan, Matt, Dan
+  - Testing in Valencia pushed to November.
+  - Mobile and smartwatch development is ready for the testing.
+  - Looking to add location data to the payload to show firefighter location on the dashboard application.
+  - Mateo is working through the Docker Compose instructions to get his environment setup. Charlie is working with him to get onboarded to begin contributing.
+  - Ryan is new and is just getting started. He is interested in some of the Python ML code we have in Rules Decision. Charlie will work with him to get onboarded into the code to begin contributing. 
+
 ### September 14, 2022
 - Agenda
   - Attendees
